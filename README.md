@@ -2,85 +2,42 @@
 
 I build operational software, browser automation, and connected hardware that removes manual work.
 
-My projects sit where software meets real operations: logistics, hospitality, internal workflows, browser-controlled processes, Home Assistant, ESP32, and Raspberry Pi.
+## Featured Projects
 
-## Flagship project
+### [VeneExpress](https://github.com/angelgc95/VeneExpress)
 
-### [VeneExpress](https://github.com/angelgc95/VeneExpress) — live logistics operations platform
+Live logistics platform connecting customer intake, boxes, sea and air shipments, public tracking, invoices, email delivery, and payments. **Status:** live and maintained. **Technology:** React, TypeScript, Vite, Supabase Postgres/Auth/RLS, Vercel Functions. [Live product](https://veneexpress.vercel.app/)
 
-[Open the live product](https://veneexpress.vercel.app/) · [View the source](https://github.com/angelgc95/VeneExpress)
+### [Cleaner Manager](https://github.com/angelgc95/cleannermanager)
 
-VeneExpress handles the full operating chain from customer records and box intake through shipments, public tracking, invoices, and payments.
-
-- Sea and air shipment workflows
-- Barcode-assisted box intake and shipment association
-- Public tracking and pricing-estimator entry points
-- Invoice generation, labels, line items, email delivery, and payment records
-- Staff, administrator, and read-only access models
-- React, TypeScript, Supabase Postgres/Auth/RLS/RPCs, Edge Functions, and Vercel Functions
-
-The project moved from an accelerated prototype into independently owned source code and an owned backend. It is live, maintained, and represents the clearest example of how I turn a fragmented business process into one operating system.
-
-## Selected systems
-
-| Project | What it does | Status |
-|---|---|---|
-| [Cleaner Manager](https://github.com/angelgc95/cleannermanager) | Turnover tasks, checklists, hours, expenses, maintenance, and payout visibility for short-term-rental teams | Live product · Public source |
-| [Hosted by Angel](https://hosted-by-angel-booking.vercel.app) | Direct-booking, guest portal, pricing, and host operations for a boutique hospitality business | Live product · Private source · Case study |
-| [RTSpro Preview](https://github.com/angelgc95/rtspro-preview) | Desktop operations platform built around explicit case state, synchronized communications, and controlled releases | Private source · Public preview |
-| [RTSpro Releases](https://github.com/angelgc95/RTSpro-releases) | Public installer and release channel for RTSpro | Public release channel |
-| [Ride Pressure Widget](https://github.com/angelgc95/ride-pressure-widget) | City-level mobility pressure signal built from live data and transparent provider coverage | Public source |
-
-## Public automation tools
+Turnover operations system for checklists, hours, expenses, maintenance, notifications, and payout visibility. **Status:** live public-source application. **Technology:** React, TypeScript, Vite, Supabase, Capacitor. [Live product](https://www.cleannermanager.com/)
 
 ### [Goose Local Data Scraper](https://github.com/angelgc95/goose-local-data-scraper)
 
-Tested read-only extraction from the focused Chrome tab using a Goose recipe, three Agent Skills, a zero-dependency MCP extension, CSV/JSON/JSONL output, reusable plans, explicit pagination, validation, metadata, and SHA-256 sidecars.
+Read-only extraction toolkit for the focused Chrome tab with structured CSV, JSON, and JSONL output. **Status:** public source with automated verification. **Technology:** JavaScript, Chrome DevTools Protocol, MCP, Goose.
 
-## Automation releases in progress
+### [Ride Pressure Widget](https://github.com/angelgc95/ride-pressure-widget)
 
-These projects are approved for public release, but I publish them only after removing target data, credentials, signing material, and environment-specific logic.
+City-level mobility pressure signal using live weather and provider-coverage data with transparent confidence states. **Status:** public source; no stable public deployment claimed. **Technology:** Next.js, React, TypeScript, SQLite.
 
-- **Browser Automation Toolkit** — Playwright, existing Chrome sessions, adaptive selectors, diagnostics, and staged execution
-- **Marketplace Workflow Runner** — minimal generic runner with ordered modules, CSV-driven inputs, and stop-on-mismatch behavior
-- **Operator-Assisted Phone Workflow Runner** — consent-based task queues, timed checkpoints, and auditable completion logs
-- **SMS Forwarder for Android** — configurable forwarding utility with signing material excluded from the public source
-- **Virtual Camera Control Layer** — original controls and recovery tooling published separately from, and with attribution to, the upstream project
+### [Smart Home & Maker Lab](https://github.com/angelgc95/smart-home-maker-lab)
 
-## Smart Home & Maker Lab
+Evidence-backed ESP32-P4 display, multi-light controller, roller-blind controller, and digital-caliper interface work. **Status:** public engineering source containing validated configurations, prototypes, and clearly marked planned work. **Technology:** ESP32, ESPHome, LVGL, Home Assistant.
 
-[Open the hobby lab](https://github.com/angelgc95/smart-home-maker-lab)
+## Selected Private-Source Systems
 
-A single public home for my ESP32, Raspberry Pi, Home Assistant, display-panel, motor, lighting, sensor, and local-control builds.
+### Hosted by Angel
 
-Current work includes:
+Live direct-booking and guest operations system for a boutique hospitality business. The implementation is private. [Live product](https://hosted-by-angel-booking.vercel.app/)
 
-- ESP32-P4 720×720 Home Assistant room panel
-- Rotary and touch multi-light controller
-- Raspberry Pi Sendspin-to-Bluetooth audio bridge
-- Motorized roller-blind controller
-- Audio-reactive WLED
-- Nextion and openHASP panel experiments
-- External-port digital caliper logger
-- Ceiling-fan control and room-level automation patterns
+### RTSpro
 
-The lab separates working builds, active prototypes, experiments, and reference notes instead of presenting everything as finished.
+Private-source desktop operations application with signed macOS installers published through its [release repository](https://github.com/angelgc95/RTSpro-releases). Latest verified public release: v0.1.17.
 
-## Core stack
+## Technical Focus
 
-- **Applications:** TypeScript, React, Next.js, Vite, Supabase, Postgres, Node.js
-- **Automation:** Playwright, Chrome CDP, structured task runners, CSV-driven workflows
-- **Connected hardware:** ESP32, ESPHome, Home Assistant, MQTT, LVGL, Raspberry Pi
-- **Delivery:** Vercel, GitHub Pages, Android, desktop release channels
+TypeScript, React, Next.js, Vite, Node.js, Playwright, Chrome CDP, Supabase, Postgres, ESP32, ESPHome, Home Assistant, LVGL, and MQTT.
 
-## How I work
+## Contact
 
-- Start from the operating bottleneck, not the feature list
-- Keep workflow state, permissions, and failure conditions explicit
-- Prefer maintainable systems over inflated architecture
-- Label live products, private systems, prototypes, and public source honestly
-- Use only real project screenshots, hardware photos, and project-specific diagrams
-
-## Portfolio
-
-[Open the full portfolio](https://angelgc95.github.io/angel-andres-portfolio/) · [View its source](https://github.com/angelgc95/angel-andres-portfolio)
+[GitHub](https://github.com/angelgc95)
