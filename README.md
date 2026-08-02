@@ -12,6 +12,14 @@ Live logistics platform connecting customer intake, boxes, sea and air shipments
 
 Turnover operations system for checklists, hours, expenses, maintenance, notifications, and payout visibility. **Status:** live public-source application. **Technology:** React, TypeScript, Vite, Supabase, Capacitor. [Live product](https://www.cleannermanager.com/)
 
+### [Hosted by Angel](https://github.com/angelgc95/hosted-by-angel)
+
+Direct-booking and guest-experience platform for two private stays in Dublin, including live availability, payments, protected guest guidance, and host operations. **Status:** live product with a public frontend. **Technology:** React, TypeScript, Vite, Vercel, Postgres, Stripe, Airbnb iCal. [Live product](https://hosted-by-angel-booking.vercel.app/)
+
+### [Agency Document Organizer](https://github.com/angelgc95/agency-document-organizer)
+
+Dry-run-first Google Drive automation that classifies incoming documents, applies consistent filenames, matches person folders, and routes uncertain results for review. **Status:** public source with 46 automated tests. **Technology:** Python, Google Drive API, OpenAI API, macOS LaunchAgents.
+
 ### [Goose Local Data Scraper](https://github.com/angelgc95/goose-local-data-scraper)
 
 Read-only extraction toolkit for the focused Chrome tab with structured CSV, JSON, and JSONL output. **Status:** public source with automated verification. **Technology:** JavaScript, Chrome DevTools Protocol, MCP, Goose.
@@ -22,13 +30,9 @@ City-level mobility pressure signal using live weather and provider-coverage dat
 
 ### [Smart Home & Maker Lab](https://github.com/angelgc95/smart-home-maker-lab)
 
-Evidence-backed ESP32-P4 display, multi-light controller, roller-blind controller, and digital-caliper interface work. **Status:** public engineering source containing validated configurations, prototypes, and clearly marked planned work. **Technology:** ESP32, ESPHome, LVGL, Home Assistant.
+Evidence-backed ESP32-P4 display, multi-light controller, roller-blind controller, and digital-caliper interface work. **Status:** public engineering source with validated configurations and documented prototype limitations. **Technology:** ESP32, ESPHome, LVGL, Home Assistant.
 
 ## Selected Private-Source Systems
-
-### Hosted by Angel
-
-Live direct-booking and guest operations system for a boutique hospitality business. The implementation is private. [Live product](https://hosted-by-angel-booking.vercel.app/)
 
 ### RTSpro
 
@@ -36,7 +40,7 @@ Private-source desktop operations application with signed macOS installers publi
 
 ## Technical Focus
 
-TypeScript, React, Next.js, Vite, Node.js, Playwright, Chrome CDP, Supabase, Postgres, ESP32, ESPHome, Home Assistant, LVGL, and MQTT.
+TypeScript, React, Next.js, Vite, Node.js, Python, Playwright, Chrome CDP, Supabase, Postgres, Google APIs, ESP32, ESPHome, Home Assistant, LVGL, and MQTT.
 
 ## Contact
 
