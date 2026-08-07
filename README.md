@@ -42,7 +42,7 @@ Evidence-backed ESP32-P4 display, multi-light controller, roller-blind controlle
 
 ### RTSpro
 
-Private-source desktop operations application with signed macOS installers published through its [release repository](https://github.com/angelgc95/RTSpro-releases). Latest verified public release: v0.1.17.
+Private-source desktop operations application with signed macOS installers published through its [release repository](https://github.com/angelgc95/RTSpro-releases). **Status:** discontinued and archived; the final public release, v0.1.17, remains downloadable for macOS.
 
 ## Technical Focus
 
@@ -50,4 +50,4 @@ TypeScript, React, Next.js, Vite, Node.js, Python, Playwright, Chrome CDP, Supab
 
 ## Contact
 
-[GitHub](https://github.com/angelgc95)
+[LinkedIn](https://www.linkedin.com/in/angel-gonzalez-34ab88184/) · [GitHub](https://github.com/angelgc95)
