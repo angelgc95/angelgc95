@@ -50,4 +50,4 @@ TypeScript, React, Next.js, Vite, Node.js, Python, Playwright, Chrome CDP, Supab
 
 ## Contact
 
-[GitHub](https://github.com/angelgc95)
+[LinkedIn](https://www.linkedin.com/in/angel-gonzalez-34ab88184/) · [GitHub](https://github.com/angelgc95)
